@@ -1,0 +1,115 @@
+* {
+  background-color: pink;
+  font-family: sans-serif;
+  margin: 0px;
+  padding: 0px;
+  /* overflow-x: hidden; */
+}
+li {
+  list-style-type: none;
+  display: inline;
+}
+ul {
+  float: right;
+  word-spacing: 20px;
+  padding-top: 20px;
+}
+.ico {
+  display: inline;
+}
+.row {
+  width: 100%;
+}
+.col1 {
+  width: 50%;
+}
+.col2 {
+  width: 50%;
+}
+
+.row1 {
+  width: 100%;
+  display: flex;
+}
+.col3 {
+  width: 50%;
+}
+.col4 {
+  width: 50%;
+}
+h3 {
+  color: red;
+}
+h1 {
+  color: white;
+}
+
+table {
+  display: flex;
+  justify-content: center;
+}
+p {
+  border: 1px solid red;
+  background-color: red;
+  width: 100px;
+}
+.web {
+  color: purple;
+}
+.well {
+  color: navy;
+}
+.am {
+  color: purple;
+}
+.h {
+  color: white;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5%;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 100px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 5%;
+}
+
+.col1 {
+  flex: 1;
+}
+
+.col2 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.col2 {
+  height: 250px;
+  width: auto;
+}
+ul {
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
+  padding-right: 10%;
+  /* gap: 30px; */
+}
+
+
+.col2 img {
+  margin-right: 150px;
+  centre-radius: 15px;
+  max-width: 100%;
+  height: auto;
+}
